@@ -11,7 +11,7 @@ pipeline {
     stage('Smoke') {
       steps {
         sh '''URL=$(python3 -c 'import json;print(json.load(open("local-output.json"))["url_container"])')
-python3 scripts/smoke_retos.py "$URL"
+python3 scripts/smoke_retos.py "$URL"'''
       }
     }
   }
