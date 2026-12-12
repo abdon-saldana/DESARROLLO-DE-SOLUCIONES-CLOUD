@@ -17,7 +17,7 @@ jobs:
       - name: Validar despliegue HTTP local
         run: |
           URL=$(python -c 'import json;print(json.load(open("local-output.json"))["url_host"])')
-          python scripts/smoke.py "$URL"
+          python scripts/smoke_retos.py "$URL"
       - uses: actions/upload-artifact@v4
         with:
           name: function-${{ github.sha }}
